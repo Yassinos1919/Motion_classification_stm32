@@ -1,0 +1,13 @@
+../X-CUBE-AI/App/network_model.c:443:9:network_model_configure_activations	16	static
+../X-CUBE-AI/App/network_model.c:480:9:network_model_configure_weights	16	static
+../X-CUBE-AI/App/network_model.c:525:9:ai_network_model_get_info	160	static
+../X-CUBE-AI/App/network_model.c:572:9:ai_network_model_get_report	160	static
+../X-CUBE-AI/App/network_model.c:619:10:ai_network_model_get_error	16	static
+../X-CUBE-AI/App/network_model.c:626:10:ai_network_model_create	24	static
+../X-CUBE-AI/App/network_model.c:637:10:ai_network_model_create_and_init	88	static
+../X-CUBE-AI/App/network_model.c:672:12:ai_network_model_inputs_get	16	static
+../X-CUBE-AI/App/network_model.c:683:12:ai_network_model_outputs_get	16	static
+../X-CUBE-AI/App/network_model.c:694:11:ai_network_model_destroy	16	static
+../X-CUBE-AI/App/network_model.c:701:9:ai_network_model_init	24	static
+../X-CUBE-AI/App/network_model.c:718:8:ai_network_model_run	24	static
+../X-CUBE-AI/App/network_model.c:726:8:ai_network_model_forward	16	static
